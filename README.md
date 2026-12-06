@@ -2,7 +2,7 @@
 
 Estudante de **Análise e Desenvolvimento de Sistemas na FGV** (previsão de conclusão: **jul/2028**), com foco em **Engenharia de Software e Desenvolvimento Backend com Java**.
 
-Antes de migrar para o desenvolvimento, construí vivência prática em ambiente corporativo atuando na implantação de sistemas ERP, análise de fluxos fiscais (NF-e/XML), controle de produção e estoque, suporte técnico de infraestrutura e interface direta entre regras de negócio e desenvolvedores.
+Antes de migrar para o desenvolvimento, construí vivência prática em ambiente corporativo atuando na implantação de sistemas ERP, análise de fluxos fiscais (NF-e/XML), controle de produção e estoque, suporte técnico de infraestrutura e interface direta entre regras de negócio e com desenvolvedores.
 
 Hoje, uno essa visão prática de operação a uma construção rigorosa de fundamentos em **Java, Orientação a Objetos, Estruturas de Dados, Algoritmos e Bancos de Dados Relacionais**, buscando minha primeira oportunidade de **estágio em Engenharia de Software / Backend**.
 
