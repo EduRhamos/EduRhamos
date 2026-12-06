@@ -11,8 +11,8 @@ Hoje, aplico essa bagagem, visão de produto e maturidade profissional na constr
 ### 🚀 O que estou estudando e construindo
 - 🎓 **Graduação:** Cursando o 3º trimestre de ADS na FGV.
 - 💻 **Backend (Java):** Aprofundando no ecossistema Java (Orientação a Objetos, Clean Code, Design Patterns) e na construção de REST APIs completas com Spring Boot, Hibernate e modelagem de banco de dados.
-- 🧠 **Matemática & Algoritmos:** Construindo base teórica forte com Matemática Discreta, Álgebra Linear e algoritmos avançados (utilizando currículos do MIT e UC Berkeley). O foco é entender a engenharia por trás do código.
-- 💡 **Projetos Práticos:** Desenvolvendo aplicações com Spring Boot e integrações de IA, focando em padrões corporativos e boas práticas de mercado (Bootcamp DIO / Itaú).
+- 🧠 **Matemática & Algoritmos:** Construindo base teórica forte com Matemática Discreta, Álgebra Linear e algoritmos avançados (utilizando currículos do MIT, UC Berkeley, CMU e Stanford). O foco é entender a engenharia por trás do código.
+- 💡 **Projetos Práticos:** Desenvolvendo aplicações com Spring Boot e integrações de IA, focando em padrões corporativos e boas práticas de mercado.
 
 ---
 
