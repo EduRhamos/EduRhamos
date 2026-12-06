@@ -15,16 +15,6 @@ Hoje, uno essa visão prática de operação a uma construção rigorosa de fund
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=680&height=55&lines=%3E+Eduardo+Ramos+%7C+Java+Backend+%26+Estruturas+de+Dados;%3E+Construindo+o+Axiom+Matching+Engine+(CLOB);%3E+ADS+%40+FGV+(2028)+%7C+Em+busca+de+Est%C3%A1gio+em+Tech" alt="Terminal Header" />
 </p>
 
-# Olá, sou o Eduardo! 👋
-
-Estudante de **Análise e Desenvolvimento de Sistemas na FGV** (previsão de conclusão: **jul/2028**), com foco em **Engenharia de Software e Desenvolvimento Backend com Java**.
-
-Antes de migrar para o desenvolvimento, construí vivência prática em ambiente corporativo atuando na implantação de sistemas ERP, análise de fluxos fiscais (NF-e/XML), controle de produção e estoque, suporte técnico de infraestrutura e interface direta entre regras de negócio e desenvolvedores.
-
-Hoje, uno essa visão prática de operação a uma construção rigorosa de fundamentos em **Java, Orientação a Objetos, Estruturas de Dados, Algoritmos e Bancos de Dados Relacionais**, buscando minha primeira oportunidade de **estágio em Engenharia de Software / Backend**.
-
----
-
 ### ⚙️ Projeto em Destaque
 
 #### 📈 Axiom Matching Engine *(em desenvolvimento)*
