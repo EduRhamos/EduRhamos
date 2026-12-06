@@ -55,14 +55,6 @@ Motor de casamento de ordens (*Central Limit Order Book*) desenvolvido em **Java
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EduRhamos&background=000000&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00FF41&hide_border=false" alt="GitHub Streak" height="190" />
-</p>
-
----
-
 ### 🌐 Conecte-se Comigo
 
 <a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI" target="_blank">
