@@ -1,63 +1,73 @@
 # Olá, sou o Eduardo! 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas na FGV, focado em Engenharia de Software e desenvolvimento **Backend**.
+Estudante de **Análise e Desenvolvimento de Sistemas na FGV** (previsão de conclusão: **jul/2028**), com foco em **Engenharia de Software e Desenvolvimento Backend com Java**.
 
-Minha vivência anterior na área de negócios corporativos me proporcionou uma compreensão profunda de como a tecnologia impacta resultados. Ao atuar ativamente na implantação de sistemas ERP corporativos, desenvolvi a habilidade de traduzir necessidades estratégicas (processos fiscais, produção e estoque) em requisitos técnicos e soluções eficientes.
+Antes de migrar para o desenvolvimento, construí vivência prática em ambiente corporativo atuando na implantação de sistemas ERP, análise de fluxos fiscais (NF-e/XML), controle de produção e estoque, suporte técnico de infraestrutura e interface direta entre regras de negócio e desenvolvedores.
 
-Hoje, aplico essa bagagem, visão de produto e maturidade profissional na construção de softwares escaláveis. Meu foco técnico atual está no ecossistema Java (Spring Boot) e em arquitetura de sistemas, aliados a uma sólida base matemática e algorítmica para a resolução de problemas complexos.
+Hoje, uno essa visão prática de operação a uma construção rigorosa de fundamentos em **Java, Orientação a Objetos, Estruturas de Dados, Algoritmos e Bancos de Dados Relacionais**, buscando minha primeira oportunidade de **estágio em Engenharia de Software / Backend**.
 
 ---
 
-### 🚀 O que estou estudando e construindo
-- 🎓 **Graduação:** Cursando o 3º trimestre de ADS na FGV.
-- 💻 **Backend (Java):** Aprofundando no ecossistema Java (Orientação a Objetos, Clean Code, Design Patterns) e na construção de REST APIs completas com Spring Boot, Hibernate e modelagem de banco de dados.
-- 🧠 **Matemática & Algoritmos:** Construindo base teórica forte com Matemática Discreta, Álgebra Linear e algoritmos avançados (utilizando currículos do MIT, UC Berkeley, CMU e Stanford). O foco é entender a engenharia por trás do código.
-- 💡 **Projetos Práticos:** Desenvolvendo aplicações com Spring Boot e integrações de IA, focando em padrões corporativos e boas práticas de mercado.
+### ⚙️ Projeto em Destaque
+
+#### 📈 Axiom Matching Engine *(em desenvolvimento)*
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Em%20Constru%C3%A7%C3%A3o-00FF41?style=flat-square)
+
+Motor de casamento de ordens (*Central Limit Order Book*) desenvolvido em **Java puro** com foco em correção, determinismo e domínio de estruturas de dados:
+- **Regras de mercado:** prioridade preço-tempo (*Price-Time Priority*), execuções parciais e totais, cancelamentos e validação de invariantes do livro.
+- **Estruturas de dados:** níveis de preço ordenados com `TreeMap` (*bids* e *asks*), indexação de ordens com `HashMap` e fila FIFO com lista duplamente encadeada intrusiva.
+- **Precisão e arquitetura:** representação interna em inteiros (`long` em *ticks* e *lots*) com validação decimal na borda, separação hexagonal do domínio e testes automatizados contra um modelo de referência.
+
+*(Link do repositório será adicionado assim que a v1 estiver publicada)*
+
+---
+
+### 🎯 Foco Atual de Estudos
+- 🎓 **Graduação:** Análise e Desenvolvimento de Sistemas na **FGV** (conclusão prevista para jul/2028).
+- ☕ **Java Core & Engenharia de Software:** aprofundamento linear em POO, gerenciamento de memória da JVM, Collections, Exceções, Generics, Clean Code e testes com JUnit 5.
+- 🧠 **Fundamentos de Computação:** Estruturas de Dados, Algoritmos, Análise de Complexidade e Matemática Discreta (complementando a graduação com materiais abertos do MIT e UC Berkeley).
+- 🗄️ **Dados & Backend:** modelagem relacional, consultas SQL e preparação para construção de APIs REST com Spring Boot.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Backend & Databases**
+**Linguagens & Banco de Dados**
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgresql,mysql" alt="Backend Stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,postgresql,mysql" alt="Linguagens e Banco de Dados" />
 </a>
 
-**OS, Infra & DevOps**
+**Sistemas, Ferramentas & IDEs**
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,aws" alt="Infra Stack" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,git,vim,idea,vscode,postman" alt="Sistemas e Ferramentas" />
 </a>
 
-**Tools & IDEs**
+**Em Estudo / Ecossistema Alvo**
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,vim,idea,vscode,postman" alt="Tools Stack" />
+  <img src="https://skillicons.dev/icons?i=spring,docker,aws" alt="Ecossistema em Estudo" />
 </a>
-
-**AI & Coding Assistants**
-<br>
-<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Copilot" />
 
 ---
 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <!-- GitHub Streak (Dias Consecutivos) -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=EduRhamos&background=000000&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00FF41&hide_border=false" alt="GitHub Streak" height="190" />
 </p>
 
 ---
 
-### 🌐 Connect With Me
+### 🌐 Conecte-se Comigo
 
-<a href="https://www.linkedin.com/in/seu-usuario" target="_blank">
+<a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn do Eduardo" />
 </a>
-<a href="mailto:seu-email@gmail.com" target="_blank">
+<a href="mailto:SEU-EMAIL-AQUI@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email do Eduardo" />
 </a>
